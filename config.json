@@ -34,7 +34,7 @@
     { "prefix": "iPad-Pre-C", "label": "防疫平板3", "kind": "student" },
     { "prefix": "iPad-Pre-D", "label": "防疫平板4", "kind": "student" },
     { "prefix": "iPad-Pre-E", "label": "防疫平板5", "kind": "student" },
-    { "prefix": "iPad-崇文09", "label": "防疫平板9", "kind": "student" },
+    { "prefix": "iPad-崇文 Pre-09", "label": "防疫平板9", "kind": "student" },
     { "prefix": "iPad-THSD-A", "label": "THSD1", "kind": "student" },
     { "prefix": "iPad-THSD-B", "label": "THSD2", "kind": "student" },
     { "prefix": "iPad-THSD-C", "label": "THSD3", "kind": "student" },
